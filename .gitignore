@@ -1,0 +1,23 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Variables de entorno y credenciales
+.env
+
+# Archivos temporales de Excel y LibreOffice
+~$*
+.~lock.*#
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
